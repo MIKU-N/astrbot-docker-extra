@@ -1,4 +1,4 @@
 # 上游基础镜像锁定信息
 # 由 .github/workflows/sync-upstream.yml 自动检测并更新，请勿手工编辑
 # 格式：<镜像引用>@<digest>
-soulter/astrbot@sha256:7df495b2bd71a9b39a17d1b63bdfdccd1ecb79f316346f1f283ad8220b20e86b
+soulter/astrbot@sha256:1fba50bc0c069ce11d09c17fb1e78082d49cf732d3fff59b19c205ef6f3a461e
