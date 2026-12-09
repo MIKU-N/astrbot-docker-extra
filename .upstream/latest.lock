@@ -3,4 +3,4 @@
 # 格式：<镜像引用>@<digest>
 #
 # 对应上游版本：v4.29.1（soulter/astrbot:latest）
-soulter/astrbot@sha256:4e3f89256bacd260f0e46215efceacc970bc90e14199d1b796f09bfaf0bdc8f3
+soulter/astrbot@sha256:1817dcfcb89298feb7372c1e0727f55156d2ac05161811df38e009465eb91b3d
